@@ -228,3 +228,7 @@
 	path = 4-davidgordievskij07-cmd
 	url = https://github.com/spbu-coding-2025/4-davidgordievskij07-cmd.git
 	branch = main
+[submodule "4-OZDOEV-AI"]
+	path = 4-OZDOEV-AI
+	url = https://github.com/spbu-coding-2025/4-OZDOEV-AI.git
+	branch = main
